@@ -1,0 +1,26 @@
+# Maven build output
+target/
+
+# Docker volumes created by the test project's docker-compose
+mongo_test_data/
+
+# Allure results and reports
+allure-results/
+allure-report/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.classpath
+*.project
+*.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment overrides (do not commit local env values)
+.env
