@@ -4,7 +4,8 @@ target/
 # Docker volumes created by the test project's docker-compose
 mongo_test_data/
 
-# Allure results and reports
+# Allure results and reports — now written inside target/ (covered by target/ above)
+# Keep this entry to also ignore any legacy root-level directory
 allure-results/
 allure-report/
 

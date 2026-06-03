@@ -118,6 +118,8 @@
                     <systemPropertyVariables>
                         <base.url>${base.url}</base.url>
                         <mongo.uri>${mongo.uri}</mongo.uri>
+                        <!-- Tell allure-testng to write into target/ so allure:serve finds it -->
+                        <allure.results.directory>${project.build.directory}/allure-results</allure.results.directory>
                     </systemPropertyVariables>
                 </configuration>
             </plugin>
@@ -127,6 +129,11 @@
                 <groupId>io.qameta.allure</groupId>
                 <artifactId>allure-maven</artifactId>
                 <version>2.12.0</version>
+                <configuration>
+                    <reportVersion>2.27.0</reportVersion>
+                    <resultsDirectory>${project.build.directory}/allure-results</resultsDirectory>
+                    <reportDirectory>${project.build.directory}/allure-report</reportDirectory>
+                </configuration>
             </plugin>
 
         </plugins>
